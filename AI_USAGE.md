@@ -84,3 +84,12 @@
 | 2026-11-26 | Claude | Asked for a CI yml | Accepted | ci.yml with validate, test ( flake8, pytest, coverage ≥70%) and integration (build all images, start the stack, integration tests) and throwing away passwords per run | ... |
 
 | 2026-11-26 | Claude | Asked how to fix the flake8 errors from the first CI run | Modified | Ran autopep8 for whitespace Eto deliberate late imports, removed an unused import and deleted a duplicated generate_packing_list after comparing both versions | ... |
+
+| 27/11 | Azure setup  | Claude gave the Cloud Shell commands | I ran every command entered passwords with read -s, and checked each resource in the Azure portal | ... |
+| 28/11 | cd.yml (build images to GHCR, deploy to Container Apps, upload UI, health check) | Claude drafted cd.yml | I set the GitHub secrets and variables and checked the run in Actions | ... |
+
+| 28/11 | CD failure: "No matching federated identity record" | Claude explained the error and how the OIDC subject is built | I added the second federated credential with the numeric repo ID; the next run passed login |
+
+| 29/11 | Migration 002 (added_at on packing_items) on Azure | Claude explained how to show before/after evidence on a table with data | I  took the before/after JSON from the live API, and confirmed old rows were backfilled and ticks kept |
+|
+| 29/11 | README | Claude | Claude made a draft of the new Readme which i reviewed and helped me to build the adr entries but only based on decisions i took and flow and the dynamics of the app |
