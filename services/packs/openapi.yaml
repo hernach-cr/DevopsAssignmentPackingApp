@@ -156,6 +156,7 @@ components:
         quantity: { type: integer, minimum: 1 }
         packed: { type: boolean }
         source: { type: string, enum: [custom, recommended] }
+        added_at: { type: string, description: When the item was added }
     NewItem:
       type: object
       required: [item_name]
