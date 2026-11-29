@@ -97,7 +97,7 @@ def list_items(trip_id):
     db = get_db()
 
     rows = db.execute(
-        "SELECT id, item_name, category, quantity, packed, source FROM packing_items WHERE trip_id=%s",
+        "SELECT id, item_name, category, quantity, packed, source, added_at FROM packing_items WHERE trip_id = %s",
         (trip_id,),).fetchall()
 
     items = [dict(row) for row in rows]
